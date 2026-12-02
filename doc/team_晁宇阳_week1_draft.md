@@ -170,7 +170,7 @@ git init
 git add .
 git commit -m "week1 submit"
 git branch -M main
-git remote add origin https://gitee.com/chaozhou-light/week1
+git remote add origin https://github.com/chao3322/week1.git
 git push -u origin main
 ```
 
